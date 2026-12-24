@@ -12,3 +12,7 @@ A fictional first-person Indian IT office survival game.
 Extract Lala-Infotech-GitHub-Source.zip for the complete source, tests and build scripts. Run npm ci, npm test, npm run build. The root index.html is the standalone browser release.
 
 WebGL2 required for 3D. Fictional satire only. See third-party license notices.
+
+## Dialogue update
+
+Questions for every colleague can be asked without spending actions, including work, deadlines, help, feedback, desk locations and office politics. Unrecognized free responses require a choice; the end-of-shift screen provides Clock out recovery.
