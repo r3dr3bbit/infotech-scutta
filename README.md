@@ -1,13 +1,14 @@
 # Lala Infotech
 
-A fictional first-person Indian IT office survival game with two connected floors, upgraded signage, tables and interactive desks.
+A fictional first-person Indian IT office survival game.
 
-- 42 employees across 12 departments (30 downstairs, 12 upstairs)
-- 144 work orders and 30 simulated workdays
-- Elevator and floor switch, first-person navigation, local saves, Hindi/Hinglish dialogue
+- Two floors linked by an elevator and a walkable stairwell
+- 42 employees across 12 departments, each with their own labeled desk
+- 144 work orders, 30 simulated workdays, local saves, and Hindi/Hinglish dialogue
+- Colleague directory supports walking to an employee or their assigned desk
 
 ## Source
 
-Extract Lala-Infotech-GitHub-Source.zip to access source modules, tests, build scripts and dependency manifests. Run npm ci, npm test, npm run build. The root index.html is the standalone browser release.
+Extract Lala-Infotech-GitHub-Source.zip for the complete source, tests and build scripts. Run npm ci, npm test, npm run build. The root index.html is the standalone browser release.
 
-Requires WebGL2 for 3D. Fictional satire only. See bundled third-party license notices.
+WebGL2 required for 3D. Fictional satire only. See third-party license notices.
